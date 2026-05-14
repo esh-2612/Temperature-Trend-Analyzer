@@ -1,0 +1,8 @@
+Temperature Trend Analysis
+Average Temperature : 54.0 degrees Celsius
+Maximum Temperature : 59.0 degrees Celsius
+Minimum Temperature : 47.0 degrees Celsius
+HIGH TEMPERATURE ALERT!!
+Temperature reached beyond 57 degrees Celcius at hour 4
+HIGH TEMPERATURE ALERT!!
+Temperature reached beyond 57 degrees Celcius at hour 9
