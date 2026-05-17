@@ -31,9 +31,8 @@ p.title("Temperature Trend Analysis")
 p.xlabel("Time[in hrs]")
 p.ylabel("Temperature[in degrees Celcius]")
 
-p.show()
-
 p.savefig("Temperature_Trend_Analysis.png")
+p.show()
 
 with open("Temperature_Trend_Analysis.txt","w") as f:
     f.write("Temperature Trend Analysis\n")
